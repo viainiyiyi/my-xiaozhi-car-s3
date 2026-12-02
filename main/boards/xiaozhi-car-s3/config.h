@@ -41,13 +41,13 @@
 #define DISPLAY_CS_PIN          GPIO_NUM_41  // CS
 #define DISPLAY_BACKLIGHT_PIN   GPIO_NUM_42  // BLK
 
-#define DISPLAY_WIDTH           240
-#define DISPLAY_HEIGHT          240
-#define DISPLAY_MIRROR_X        false
-#define DISPLAY_MIRROR_Y        false
-#define DISPLAY_SWAP_XY         false
-#define DISPLAY_OFFSET_X        0
-#define DISPLAY_OFFSET_Y        0
+#define DISPLAY_WIDTH   320
+#define DISPLAY_HEIGHT  240
+#define DISPLAY_MIRROR_X true
+#define DISPLAY_MIRROR_Y false
+#define DISPLAY_SWAP_XY  true
+#define DISPLAY_OFFSET_X  0
+#define DISPLAY_OFFSET_Y  0
 #define DISPLAY_BACKLIGHT_OUTPUT_INVERT false
 
 #endif // _BOARD_CONFIG_H_
